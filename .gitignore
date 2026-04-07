@@ -1,0 +1,31 @@
+# 编译产物
+**/.pio/
+**/build/
+**/dist/
+**/bin/
+**/obj/
+
+# 临时文件
+**/*.tmp
+**/*.temp
+**/.DS_Store
+**/Thumbs.db
+
+# IDE 配置
+**/.vscode/
+**/.idea/
+**/*.suo
+**/*.user
+
+# 依赖库
+**/lib/
+
+# 日志文件
+**/*.log
+
+# 环境配置
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
